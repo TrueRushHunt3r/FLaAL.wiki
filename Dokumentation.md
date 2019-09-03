@@ -77,7 +77,7 @@ _Beispiel:_ `\transition{q1}{q2}{a;b;c;d}`
 Typ | Beschreibung | Beispiel
 --- | ------------ | --------
 DEA | Jedes Symbol aus dem Alphabet kann mit einem Semikolon getrennt angegeben werden. | `\transition{q1}{q2}{a;b;c;d}`
-NEA | Jedes Symbol aus dem Alphabet kann mit einem Semikolon getrennt angegeben werden. Um ein epsilon einzufügen kann man $\varepsilon$ als Zeichen angeben. | `\transition{q1}{q2}{$\varepsilon$;a;b;c;d}`
+NEA | Jedes Symbol aus dem Alphabet kann mit einem Semikolon getrennt angegeben werden. Um ein epsilon einzufügen kann man $\varepsilon$ als Zeichen angeben. Alternativ kann das erste Zeichen weggelassen werden und es wird automatisch ein Epsilon eingefügt. (`{;a;b}`)| `\transition{q1}{q2}{$\varepsilon$;a;b;c;d}`
 DKA | TBD |
 NKA | TBD |
 TM | TBD |
