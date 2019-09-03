@@ -5,7 +5,7 @@ Um FLaAL zu benutzen, musst du die `FLaAL.sty` Datei aus dem `src` Ordner herunt
 
 # Befehle
 # Umgebungen
-## tg (transitiongraph)
+## transitiongraph
 Mit dieser Umgebung kann ein Übergangsgraph für Formale Sprachen erstellt werden.
 ### Argumente
 Diese Umgebung nimmt ein optionales Argument. Folgende Argumente können genutzt werden:
