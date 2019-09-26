@@ -24,7 +24,7 @@ _Syntax:_ `\state[<TYP>]{<NAME>}{<X-POS>}{<Y-POS>}`
 
 Argument | Beschreibung | Optional | Werte | Default
 --- | --- | --- | --- | ---
-TYP | Legt fest, von welchem Typ der Zustand ist. | ja | start, final, normal | normal
+TYP | Legt fest, von welchem Typ der Zustand ist. Der Typ 'stafi' bedeutet, dass der Zustand Start- und Finalzustand ist. | ja | start, final, stafi, normal | normal
 NAME | Der Name des Zustands, welcher in dem Zustand zu sehen ist und mit dem bei den Übergängen referenziert wird. | nein 
 X-POS | Die X-Postition des Zustands. Der Sichtbereich auf einem A4-Blatt beträgt etwa 0-150. | nein
 Y-POS | Die Y-Position des Zustands. Der Sichtbereich auf einem A4-Blatt beträgt etwa 0-200. | nein
