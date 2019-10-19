@@ -1,1 +1,3 @@
-Welcome to the FLaAL wiki!
+Welcome im FLaAL wiki!
+
+Zur Dokumentation des LaTeX-Paketes FLaAL
