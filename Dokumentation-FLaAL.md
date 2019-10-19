@@ -78,6 +78,6 @@ Typ | Beschreibung | Beispiel
 --- | ------------ | --------
 DEA | Jedes Symbol aus dem Alphabet kann mit einem Semikolon getrennt angegeben werden. | `\transition{q1}{q2}{a;b;c;d}`
 NEA | Jedes Symbol aus dem Alphabet kann mit einem Semikolon getrennt angegeben werden. Um ein epsilon einzufügen kann man $\varepsilon$ als Zeichen angeben. Alternativ kann das erste Zeichen weggelassen werden und es wird automatisch ein Epsilon eingefügt. (`{;a;b}`)| `\transition{q1}{q2}{$\varepsilon$;a;b;c;d}`
-DKA | Alle Übergänge werden mit einem Semikolon getrennt. Der Top of Stack, das Eingabezeichen und das Kellerwort werden per Komma getrennt. Wenn das Kellerwort leer sein soll, kann das einfach frei gelassen werden. | `\transition{q1}{q2}{$,a,$$;$,b,;$,c,$$$}`
-NKA | Alle Übergänge werden mit einem Semikolon getrennt. Der Top of Stack, das Eingabezeichen und das Kellerwort werden per Komma getrennt. Wenn das Kellerwort leer sein soll, kann das einfach frei gelassen werden. Zusätzlich kann auch das Eingabezeichen freigelassen werden, damit ein Epsilon eingefügt wird. | `\transition{q1}{q2}{$,,$$;$,,;$,c,$$$}`
-TM | TBD |
+DKA | Alle Übergänge werden mit einem Semikolon getrennt. Der Top of Stack, das Eingabezeichen und das Kellerwort werden per Komma getrennt. Wenn das Kellerwort leer sein soll, kann das einfach frei gelassen werden. | `\transition{q1}{q2}{£,a,££;£,b,;£,c,£££}`
+NKA | Alle Übergänge werden mit einem Semikolon getrennt. Der Top of Stack, das Eingabezeichen und das Kellerwort werden per Komma getrennt. Wenn das Kellerwort leer sein soll, kann das einfach frei gelassen werden. Zusätzlich kann auch das Eingabezeichen freigelassen werden, damit ein Epsilon eingefügt wird. | `\transition{q1}{q2}{£,,£;£,,;£,c,£}`
+TM | Alle Übergänge werden mit einem Semikolon getrennt. Das zu lesende Zeichen, das zu schreibende Zeichen und die Richtung werden durch ein Komma getrennt. | `\transition{q1}{q2}{0,1,R;1,0,L}`
