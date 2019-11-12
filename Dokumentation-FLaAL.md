@@ -23,9 +23,9 @@ _Syntax:_ `\state[<TYP>]{<NAME>}{<X-POS>}{<Y-POS>}`
 Argument | Beschreibung | Optional | Werte | Default
 --- | --- | --- | --- | ---
 TYP | Legt fest, von welchem Typ der Zustand ist. `n=normale Zustand`, `s=Startzustand`, `f=Finalzustand`, `sf=Start- und Finalzustand` | ja | s, f, sf, n | n
-NAME | Der Name des Zustands, welcher in dem Zustand zu sehen ist und mit dem bei den Übergängen referenziert wird. | nein 
-X-POS | Die X-Postition des Zustands. Der Sichtbereich auf einem A4-Blatt beträgt etwa 0-150. | nein
-Y-POS | Die Y-Position des Zustands. Der Sichtbereich auf einem A4-Blatt beträgt etwa 0-200. | nein
+NAME | Der Name des Zustands, welcher in dem Zustand zu sehen ist und mit dem bei den Übergängen referenziert wird. | nein | Buchstaben a-zA-Z und Zahlen |
+X-POS | Die X-Postition des Zustands. Der Sichtbereich auf einem A4-Blatt beträgt etwa 0-150. | nein | Reelle Zahlen |
+Y-POS | Die Y-Position des Zustands. Der Sichtbereich auf einem A4-Blatt beträgt etwa 0-200. | nein | Reelle Zahlen |
 
 **\transition**
 
