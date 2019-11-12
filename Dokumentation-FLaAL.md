@@ -9,13 +9,11 @@ Um FLaAL zu benutzen, musst du die `FLaAL.sty` Datei aus dem `src` Ordner herunt
 Mit dieser Umgebung kann ein Übergangsgraph für Formale Sprachen erstellt werden.
 ### Argumente
 Diese Umgebung nimmt ein optionales Argument. Folgende Argumente können genutzt werden:
-- dea
-- nea
-- dka
-- nka
+- fa
+- pa
 - tm
 
-Damit legt man fest um was für eine Art Automat es sich handelt. Gibt man kein Argument an, dann wird standardmäßig `dea` gewählt.
+Damit legt man fest um was für eine Art Automat es sich handelt. Gibt man kein Argument an, dann wird standardmäßig `fa` gewählt. `fa` steht für _finite automata_, `pa` steht für _pushdown automata_ und `tm` für _Turing machine_.
 
 ### Befehle in der Umgebung
 **\state**
@@ -24,7 +22,7 @@ _Syntax:_ `\state[<TYP>]{<NAME>}{<X-POS>}{<Y-POS>}`
 
 Argument | Beschreibung | Optional | Werte | Default
 --- | --- | --- | --- | ---
-TYP | Legt fest, von welchem Typ der Zustand ist. Der Typ 'stafi' bedeutet, dass der Zustand Start- und Finalzustand ist. | ja | start, final, stafi, normal | normal
+TYP | Legt fest, von welchem Typ der Zustand ist. `n=normale Zustand`, `s=Startzustand`, `f=Finalzustand`, `sf=Start- und Finalzustand` | ja | s, f, sf, n | n
 NAME | Der Name des Zustands, welcher in dem Zustand zu sehen ist und mit dem bei den Übergängen referenziert wird. | nein 
 X-POS | Die X-Postition des Zustands. Der Sichtbereich auf einem A4-Blatt beträgt etwa 0-150. | nein
 Y-POS | Die Y-Position des Zustands. Der Sichtbereich auf einem A4-Blatt beträgt etwa 0-200. | nein
@@ -76,8 +74,19 @@ _Beispiel:_ `\transition{q1}{q2}{a;b;c;d}`
 
 Typ | Beschreibung | Beispiel
 --- | ------------ | --------
-DEA | Jedes Symbol aus dem Alphabet kann mit einem Semikolon getrennt angegeben werden. | `\transition{q1}{q2}{a;b;c;d}`
-NEA | Jedes Symbol aus dem Alphabet kann mit einem Semikolon getrennt angegeben werden. Um ein epsilon einzufügen kann man $\varepsilon$ als Zeichen angeben. Alternativ kann das erste Zeichen weggelassen werden und es wird automatisch ein Epsilon eingefügt. (`{;a;b}`)| `\transition{q1}{q2}{$\varepsilon$;a;b;c;d}`
-DKA | Alle Übergänge werden mit einem Semikolon getrennt. Der Top of Stack, das Eingabezeichen und das Kellerwort werden per Komma getrennt. Wenn das Kellerwort leer sein soll, kann das einfach frei gelassen werden. | `\transition{q1}{q2}{£,a,££;£,b,;£,c,£££}`
-NKA | Alle Übergänge werden mit einem Semikolon getrennt. Der Top of Stack, das Eingabezeichen und das Kellerwort werden per Komma getrennt. Wenn das Kellerwort leer sein soll, kann das einfach frei gelassen werden. Zusätzlich kann auch das Eingabezeichen freigelassen werden, damit ein Epsilon eingefügt wird. | `\transition{q1}{q2}{£,,£;£,,;£,c,£}`
-TM | Alle Übergänge werden mit einem Semikolon getrennt. Das zu lesende Zeichen, das zu schreibende Zeichen und die Richtung werden durch ein Komma getrennt. | `\transition{q1}{q2}{0,1,R;1,0,L}`
+Finite Automata | Jedes Symbol aus dem Alphabet kann mit einem Semikolon getrennt angegeben werden. Um ein epsilon einzufügen kann man $\varepsilon$ als Zeichen angeben. Alternativ kann das erste Zeichen weggelassen werden und es wird automatisch ein Epsilon eingefügt. (`{;a;b}`) | `\transition{q1}{q2}{$\varepsilon$;a;b;c;d}`
+Pushdown Automata | Alle Übergänge werden mit einem Semikolon getrennt. Der Top of Stack, das Eingabezeichen und das Kellerwort werden per Komma getrennt. Wenn das Kellerwort leer sein soll, kann das einfach frei gelassen werden. Zusätzlich kann auch das Eingabezeichen freigelassen werden, damit ein Epsilon eingefügt wird. | `\transition{q1}{q2}{\$,,\$;\$,,;\$,c,\$}`
+Turing Machine | Alle Übergänge werden mit einem Semikolon getrennt. Das zu lesende Zeichen, das zu schreibende Zeichen und die Richtung werden durch ein Komma getrennt. | `\transition{q1}{q2}{0,1,R;1,0,L}`
+
+### LaTeX Compiler
+
+Dies ist eine Tabelle mit LaTeX Compilern, welche aufzeigt ob dieser Compiler für FLaAL genutzt werden kann:
+
+Compiler | Kann genutzt werden | Probleme
+-------- | ------------------- | --------
+TeXLive | Ja | 
+MikTeX | ? |
+LuaLaTeX | Ja |
+XeLaTeX | Ja |
+LaTeX | Nein | Kein mehrfach auftreten von Dollarzeichen in den Labels von `\transition` möglich.
+pdfLaTeX | Nein | Kein mehrfach auftreten von Dollarzeichen in den Labels von `\transition` möglich.
