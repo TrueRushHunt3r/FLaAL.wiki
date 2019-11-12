@@ -16,7 +16,7 @@ Wie man sieht benötigt man NODE JS für die Ausführung der Datei. `-fn` steht 
 
 Weiter Flags für die Anwendung:
 * `-a`, gib eine Zahl an, um eine Beispieljson zu übersetzen. Diese sind im Code der `index.js` enthalten. ( von 0 bis 4)
-* `-sd`, wenn diese Flag angegeben wird tauscht der Compiler alle Dollars durch Und-Zeichen aus. Da LaTeX Probleme mit dem Dollarzeichen hat, kann das sinnvoll sein.
+* `-sd`, wenn diese Flag angegeben wird tauscht der Compiler alle Dollars durch Und-Zeichen aus. Da manche LaTeX-Compiler Probleme mit dem Dollarzeichen haben, kann das sinnvoll sein.
 * `-fy`, alle y-Werte werden invertiert.
 
 ## Die Optionen des Compilers
