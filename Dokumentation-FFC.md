@@ -12,7 +12,7 @@ Man hat auch die Möglichkeit durch die `index.js` den Compiler als CLI-Anwendun
 node index.js -fn myAutomatFromFLACI.json
 ``` 
 
-Wie man sieht benötigt man NODE JS für die Ausführung der Datei. `-fn` steht für filename und dort kann man den Namen einer Datei im gleich Ordner angeben. Sollte eine JSON sein und im Format einer AutomatenJSON von FLACI.
+Wie man sieht, benötigt man NODE JS für die Ausführung der Datei. `-fn` steht für filename und dort kann man den Namen einer Datei im gleich Ordner angeben. Sollte eine JSON sein und im Format einer AutomatenJSON von FLACI.
 
 Weiter Flags für die Anwendung:
 * `-a`, gib eine Zahl an, um eine Beispieljson zu übersetzen. Diese sind im Code der `index.js` enthalten. ( von 0 bis 4)
