@@ -1,7 +1,7 @@
 Willkommen in der Dokumentation von FLaAL!
 
 # Grundlagen
-Um FLaAL zu benutzen, musst du die `FLaAL.sty` Datei aus dem `src` Ordner herunterladen. Dann kopierst du die Datei einfach in den gleichen Ordner wo auch deine `.tex` Datei liegt. In der `.tex` brauchst du dann die Zeile `\usepackage{FLaAL}` und schon kannst du alle Befehle von FLaAL nutzen.
+Um FLaAL zu benutzen, musst du die `FLaAL.sty` Datei aus dem `src/FLaAL` Ordner herunterladen. Dann kopierst du die Datei einfach in den gleichen Ordner wo auch deine `.tex` Datei liegt. In der `.tex` brauchst du dann die Zeile `\usepackage{FLaAL}` und schon kannst du alle Befehle von FLaAL nutzen.
 
 # Befehle
 # Umgebungen
