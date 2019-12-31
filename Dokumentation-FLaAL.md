@@ -78,7 +78,7 @@ Finite Automata | Jedes Symbol aus dem Alphabet kann mit einem Semikolon getrenn
 Pushdown Automata | Alle Übergänge werden mit einem Semikolon getrennt. Der Top of Stack, das Eingabezeichen und das Kellerwort werden per Komma getrennt. Wenn das Kellerwort leer sein soll, kann das einfach frei gelassen werden. Zusätzlich kann auch das Eingabezeichen freigelassen werden, damit ein Epsilon eingefügt wird. | `\transition{q1}{q2}{\$,,\$;\$,,;\$,c,\$}`
 Turing Machine | Alle Übergänge werden mit einem Semikolon getrennt. Das zu lesende Zeichen, das zu schreibende Zeichen und die Richtung werden durch ein Komma getrennt. | `\transition{q1}{q2}{0,1,R;1,0,L}`
 
-### LaTeX Compiler
+# LaTeX Compiler
 
 Dies ist eine Tabelle mit LaTeX Compilern, welche aufzeigt ob dieser Compiler für FLaAL genutzt werden kann:
 
@@ -90,3 +90,7 @@ LuaLaTeX | Ja |
 XeLaTeX | Ja |
 LaTeX | Nein | Kein mehrfach auftreten von Dollarzeichen in den Labels von `\transition` möglich.
 pdfLaTeX | Nein | Kein mehrfach auftreten von Dollarzeichen in den Labels von `\transition` möglich.
+
+# Layout
+
+Um die Graphen von FLaAL in ein bestimmtes Layout zu bringen, z.B. sie in zwei Spalten anzuordnen, können die herkömmlichen Befehle von LaTeX genutzt werden. Auch Funktionen wie `scalebox` können auf die Graphen angewandt werden.
